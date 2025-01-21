@@ -1,6 +1,6 @@
 [Home]()
 
-[Extensions](extensions)
+### [Extensions](extensions)
 - Sidebar
 - Window Tab
 - Resource Creation Menu
