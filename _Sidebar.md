@@ -1,5 +1,7 @@
 ### Outerbase Studio
+
 - **Home**
+
 - **Extensions**
   - [Introduction](extensions)
   - [[Sidebar]]
